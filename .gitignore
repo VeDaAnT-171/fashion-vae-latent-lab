@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling & caches
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw Fashion-MNIST downloads (auto-downloaded by torchvision when running pipeline)
+data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
